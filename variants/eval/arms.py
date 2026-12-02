@@ -104,11 +104,12 @@ DEEPTEX_ORDER = ("deeptex_renloss_21", "deeptex_split_nb23", "deeptex_split_nb7"
 DISPLAY = {
     "bilinear": "bilinear",
     "deeptex_renloss_21": "DeepTex shared (renloss_21, nb23)",
-    "deeptex_split_nb23": "DeepTex split nb23 x3",
-    "deeptex_split_nb7": "DeepTex split nb7 x3",
-    "deeptex_split_nb7_b8": "DeepTex split nb7 x3 B=8",
-    "deeptex_split_nb23_rmgrey": "DeepTex split nb23 x3 RM grey",
-    "deeptex_split_nb7_rmgrey": "DeepTex split nb7 x3 RM grey",
+    # 3x / 0.93x = total G parameters vs the shared G (three group generators each)
+    "deeptex_split_nb23": "DeepTex split nb23 3x",
+    "deeptex_split_nb7": "DeepTex split nb7 0.93x",
+    "deeptex_split_nb7_b8": "DeepTex split nb7 0.93x B=8",
+    "deeptex_split_nb23_rmgrey": "DeepTex split nb23 3x RM grey",
+    "deeptex_split_nb7_rmgrey": "DeepTex split nb7 0.93x RM grey",
     "matup_shared": "MatUp shared MLP",
     "matup_split": "MatUp split MLP",
     "matup_split_x1": "MatUp split MLP 1x",

@@ -79,7 +79,7 @@ bash scripts/deeptex_split.sh smoke nb7b8
 bash scripts/deeptex_split.sh train nb7b8
 tail -f runs/logs/deeptex_split_nb7_b8_train.log
 bash scripts/deeptex_split.sh stop train nb7b8
-#     끝나면 [6] 평가를 다시: infer -> montage -> score (새 arm "DeepTex split nb7 x3 B=8"이 추가됨)
+#     끝나면 [6] 평가를 다시: infer -> montage -> score (새 arm "DeepTex split nb7 0.93x B=8"이 추가됨)
 
 # 4-6 RM 손실 수정: RM 네트워크의 pixel/VGG/D 손실을 [0,R,M] 묶음 이미지가 아니라
 #     회색 roughness, 회색 metallic 이미지로 계산 (공유 모델과 같은 방식, w_rm 25)
